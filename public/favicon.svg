@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" fill="none">
+  <defs>
+    <!-- Background glow gradient -->
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0"/>
+    </radialGradient>
+    <!-- Core metallic/electric gradient -->
+    <linearGradient id="primaryGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="50%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#ec4899"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#3b82f6" flood-opacity="0.4"/>
+    </filter>
+  </defs>
+
+  <!-- Background Glow -->
+  <circle cx="50" cy="50" r="48" fill="url(#glow)" />
+
+  <!-- Outer circular refund loop (arrow) -->
+  <path d="M 50,15 A 35,35 0 1,1 25,28 M 20,18 L 26,29 L 15,31" 
+        stroke="url(#primaryGrad)" 
+        stroke-width="6" 
+        stroke-linecap="round" 
+        stroke-linejoin="round"
+        filter="url(#shadow)" />
+
+  <!-- Inner modern shopping bag with refund shield -->
+  <path d="M 38,42 L 62,42 L 65,70 C 65,74 61,78 57,78 L 43,78 C 39,78 35,74 35,70 Z" 
+        fill="#0f172a" 
+        stroke="url(#primaryGrad)" 
+        stroke-width="5" 
+        stroke-linejoin="round" />
+        
+  <!-- Handle of the bag -->
+  <path d="M 44,42 C 44,35 56,35 56,42" 
+        stroke="url(#primaryGrad)" 
+        stroke-width="4" 
+        stroke-linecap="round" />
+
+  <!-- Inside bag shield mark (refund verification tick) -->
+  <path d="M 44,61 L 48,65 L 56,56" 
+        stroke="#10b981" 
+        stroke-width="4" 
+        stroke-linecap="round" 
+        stroke-linejoin="round" />
+</svg>
